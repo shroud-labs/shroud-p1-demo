@@ -85,7 +85,7 @@ fun MainPreview() {
         // Stand-in for the Stats and Home screens, which are previewed from their own files.
         Text(
             if (selectedTab == 0) "Stats" else "Hello, World!",
-            color = if (selectedTab == 0) MaterialTheme.colorScheme.onSurface else Color(0xFFE91E63),
+            color = if (selectedTab == 0) MaterialTheme.colorScheme.onSurface else Color(0xFF43A047),
             style = if (selectedTab == 0) MaterialTheme.typography.bodyLarge else MaterialTheme.typography.displaySmall,
             fontWeight = if (selectedTab == 0) FontWeight.Normal else FontWeight.Bold,
             modifier = Modifier.padding(24.dp).shroudId("main/preview_body"),
