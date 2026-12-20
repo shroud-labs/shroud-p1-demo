@@ -1,4 +1,4 @@
-package com.shroudlabs.pdemo.data
+package com.shroudlabs.hello.data
 
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flowOf

@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.shroudlabs.pdemo"
+    namespace = "com.shroudlabs.hello"
     compileSdk {
         version = release(libs.versions.compileSdk.get().toInt()) {
             minorApiLevel = libs.versions.compileSdkMinor.get().toInt()
@@ -12,7 +12,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.shroudlabs.pdemo"
+        applicationId = "com.shroudlabs.hello"
         minSdk = libs.versions.minSdk.get().toInt()
         targetSdk = libs.versions.targetSdk.get().toInt()
         // CI passes BUILD_NUMBER for tester builds so each upload is newer than the last.

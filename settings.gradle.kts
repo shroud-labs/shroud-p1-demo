@@ -16,7 +16,7 @@ dependencyResolutionManagement {
 
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
-rootProject.name = "shroud-p1-demo"
+rootProject.name = "shroud-template-hello"
 
 include(":composeApp")
 include(":androidApp")

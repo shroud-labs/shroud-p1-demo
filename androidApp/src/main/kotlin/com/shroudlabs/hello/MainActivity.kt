@@ -1,4 +1,4 @@
-package com.shroudlabs.pdemo
+package com.shroudlabs.hello
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity

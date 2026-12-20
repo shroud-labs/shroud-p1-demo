@@ -9,7 +9,7 @@ plugins {
 
 kotlin {
     android {
-        namespace = "com.shroudlabs.pdemo.shared"
+        namespace = "com.shroudlabs.hello.shared"
         compileSdk {
             version = release(libs.versions.compileSdk.get().toInt()) {
                 minorApiLevel = libs.versions.compileSdkMinor.get().toInt()
@@ -39,6 +39,14 @@ kotlin {
             implementation(libs.koin.core)
             implementation(libs.koin.compose.viewmodel)
             implementation(libs.kotlinx.coroutines.core)
+            implementation(libs.ktor.client.core)
+            implementation(libs.kotlinx.serialization.json)
+        }
+        androidMain.dependencies {
+            implementation(libs.ktor.client.okhttp)
+        }
+        iosMain.dependencies {
+            implementation(libs.ktor.client.darwin)
         }
     }
 }

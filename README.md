@@ -1,4 +1,4 @@
-# Shroud P1 Demo
+# Hello
 
 A Compose Multiplatform app for Android and iOS, made with [Shroud](https://github.com/shroud-labs/Shroud).
 
