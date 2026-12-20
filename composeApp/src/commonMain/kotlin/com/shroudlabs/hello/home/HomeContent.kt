@@ -7,6 +7,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.unit.dp
 import com.shroudlabs.hello.shroud.shroudId
 
@@ -15,7 +16,7 @@ import com.shroudlabs.hello.shroud.shroudId
 @Composable
 fun HomeContent(title: String) {
     Column(modifier = Modifier.fillMaxSize().padding(24.dp).shroudId("home/root")) {
-        Text(title, color = Color(0xFF1E88E5), modifier = Modifier.shroudId("home/title"))
+        Text(title, color = Color(0xFF1E88E5), fontStyle = FontStyle.Italic, modifier = Modifier.shroudId("home/title"))
     }
 }
 
