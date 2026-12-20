@@ -8,6 +8,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.shroudlabs.hello.shroud.shroudId
@@ -22,6 +23,7 @@ fun HomeContent(title: String) {
             color = Color(0xFF1E88E5),
             style = MaterialTheme.typography.displaySmall,
             fontWeight = FontWeight.Bold,
+            fontStyle = FontStyle.Italic,
             modifier = Modifier.shroudId("home/title"),
         )
     }
