@@ -20,7 +20,7 @@ fun HomeContent(title: String) {
     Column(modifier = Modifier.fillMaxSize().padding(24.dp).shroudId("home/root")) {
         Text(
             title,
-            color = Color(0xFF43A047),
+            color = Color(0xFF1E88E5),
             style = MaterialTheme.typography.displaySmall,
             fontWeight = FontWeight.Bold,
             fontStyle = FontStyle.Italic,
