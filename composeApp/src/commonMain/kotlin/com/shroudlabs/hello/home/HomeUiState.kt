@@ -1,4 +1,4 @@
-package com.shroudlabs.pdemo.home
+package com.shroudlabs.hello.home
 
 sealed interface HomeUiState {
     data object Loading : HomeUiState

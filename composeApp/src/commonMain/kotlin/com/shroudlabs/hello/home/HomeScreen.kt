@@ -1,4 +1,4 @@
-package com.shroudlabs.pdemo.home
+package com.shroudlabs.hello.home
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize

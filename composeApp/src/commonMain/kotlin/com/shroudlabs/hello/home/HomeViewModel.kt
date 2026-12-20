@@ -1,8 +1,8 @@
-package com.shroudlabs.pdemo.home
+package com.shroudlabs.hello.home
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.shroudlabs.pdemo.data.GreetingRepository
+import com.shroudlabs.hello.data.GreetingRepository
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.map
